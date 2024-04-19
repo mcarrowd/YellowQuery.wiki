@@ -15,6 +15,6 @@
 |-----|-----|
 | Reference (обязательный) | Внешняя навигационная ссылка объекта, для которого требуется получить представление |
 
-Демонстрация:
+##### Демонстрация
 
 <img src="https://github.com/mcarrowd/YellowQuery/assets/4023864/e127ce18-29ec-444b-8c43-f998e7a2ab7a " data-canonical-src="https://github.com/mcarrowd/YellowQuery/assets/4023864/e127ce18-29ec-444b-8c43-f998e7a2ab7a " width="600" height="450" />
