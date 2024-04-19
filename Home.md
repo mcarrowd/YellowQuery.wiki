@@ -19,7 +19,7 @@
 
 ##### Демонстрация
 
-<img src="https://github.com/mcarrowd/YellowQuery/assets/4023864/8f01d94c-585d-44de-a1ca-594b9033c131 " data-canonical-src="https://github.com/mcarrowd/YellowQuery/assets/4023864/8f01d94c-585d-44de-a1ca-594b9033c131 " width="600" height="450" />
+<img src="https://github.com/mcarrowd/YellowQuery/assets/4023864/cc37e27c-f24c-4a14-bbb6-a6d8592a5111 " data-canonical-src="https://github.com/mcarrowd/YellowQuery/assets/4023864/cc37e27c-f24c-4a14-bbb6-a6d8592a5111 " width="600" height="450" />
 
 ## Функция REFP
 Функция получает представление ссылки.
@@ -38,4 +38,4 @@
 
 ##### Демонстрация
 
-<img src="https://github.com/mcarrowd/YellowQuery/assets/4023864/e127ce18-29ec-444b-8c43-f998e7a2ab7a " data-canonical-src="https://github.com/mcarrowd/YellowQuery/assets/4023864/e127ce18-29ec-444b-8c43-f998e7a2ab7a " width="600" height="450" />
+<img src="https://github.com/mcarrowd/YellowQuery/assets/4023864/3fe85b63-3867-4a17-aed4-34498439e5fb " data-canonical-src="https://github.com/mcarrowd/YellowQuery/assets/4023864/3fe85b63-3867-4a17-aed4-34498439e5fb " width="600" height="450" />
