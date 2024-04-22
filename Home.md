@@ -56,6 +56,7 @@
 ![YQ-03c](https://github.com/mcarrowd/YellowQuery/assets/4023864/5eb9b109-9c45-4b0b-b3f1-32a845b58fa3)
 
 </details>
+
 ## Функция REFA
 
 Функция получает значение реквизита ссылки.
