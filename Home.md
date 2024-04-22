@@ -33,7 +33,7 @@
 * Массивы задаются в виде прямоугольных областей ячеек одиночной ширины или высоты.
 * Таблицы значений задаются в виде прямоугольных областей ячеек. Первая строка области должна содержать имена колонок таблицы. Имена колонок должны быть корректными идентификаторами 1С. В области должно быть две или больше колонок. Таблица с одной колонкой будет воспринята как массив.
 * В запросе таблицы значений доступны как временные таблицы по имени параметра.
- 
+
 ### Демо
 
 ![YQ demo](https://github.com/mcarrowd/YellowQuery/assets/4023864/1d21a032-c1cf-4df0-be44-a62f5d505f7e)
@@ -57,7 +57,7 @@
 
 ### Демо
 
-<img src="https://github.com/mcarrowd/YellowQuery/assets/4023864/cc37e27c-f24c-4a14-bbb6-a6d8592a5111 " data-canonical-src="https://github.com/mcarrowd/YellowQuery/assets/4023864/cc37e27c-f24c-4a14-bbb6-a6d8592a5111 " width="600" height="450" />
+![REFA-01c](https://github.com/mcarrowd/YellowQuery/assets/4023864/1e8a2581-f31d-4b76-b267-d04365b1342f)
 
 ## Функция REFP
 
@@ -77,4 +77,4 @@
 
 ### Демо
 
-<img src="https://github.com/mcarrowd/YellowQuery/assets/4023864/3fe85b63-3867-4a17-aed4-34498439e5fb " data-canonical-src="https://github.com/mcarrowd/YellowQuery/assets/4023864/3fe85b63-3867-4a17-aed4-34498439e5fb " width="600" height="450" />
+![REFA-01c](https://github.com/mcarrowd/YellowQuery/assets/4023864/cf418412-a734-4bb3-a566-9cc8699b1f18)
