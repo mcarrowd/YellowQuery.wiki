@@ -36,7 +36,19 @@
 
 ### Демо
 
-![YQ demo](https://github.com/mcarrowd/YellowQuery/assets/4023864/1d21a032-c1cf-4df0-be44-a62f5d505f7e)
+<details open>
+  <summary> Обычный запрос </summary>
+
+![YQ-01c](https://github.com/mcarrowd/YellowQuery/assets/4023864/1d21a032-c1cf-4df0-be44-a62f5d505f7e)
+
+</details>
+
+<details>
+  <summary> Запрос с параметром-массивом </summary>
+
+![YQ-02c](https://github.com/mcarrowd/YellowQuery/assets/4023864/8852003b-cdad-4e09-9519-0dba39e83c27)
+
+</details>
 
 ## Функция REFA
 
@@ -77,4 +89,4 @@
 
 ### Демо
 
-![REFA-01c](https://github.com/mcarrowd/YellowQuery/assets/4023864/cf418412-a734-4bb3-a566-9cc8699b1f18)
+![REFP-01c](https://github.com/mcarrowd/YellowQuery/assets/4023864/cf418412-a734-4bb3-a566-9cc8699b1f18)
